@@ -1,0 +1,17 @@
+"./Wheels.obj"
+"./blackline.obj"
+"./clocks.obj"
+"./display.obj"
+"./init.obj"
+"./interrupts.obj"
+"./led.obj"
+"./main.obj"
+"./ports.obj"
+"./serial.obj"
+"./switches.obj"
+"./system.obj"
+"./timers.obj"
+"../Compiled/LCD.obj"
+"../lnk_msp430fr2355.cmd"
+-lfrwp_init.a
+-llibc.a
